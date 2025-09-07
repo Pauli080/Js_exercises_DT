@@ -80,3 +80,10 @@ console.log(girls, typeof girls);
 
 let xGirlFriends = Number(girlFriends);
 console.log(xGirlFriends, typeof xGirlFriends);
+
+//Type Coercion
+let myAge = "20";
+let firendAge = 21;
+
+let bthAge = myAge + firendAge;
+console.log(bthAge);
