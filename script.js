@@ -1,7 +1,7 @@
 //String
-const firstName = "Paulinus";
-const lastName = "Offozor";
-console.log(firstName + " " + lastName);
+const firstName1 = "Paulinus";
+const lastName1 = "Offozor";
+console.log(firstName1 + " " + lastName1);
 
 //Number
 const num1 = 30;
@@ -87,3 +87,44 @@ let firendAge = 21;
 
 let bthAge = myAge + firendAge;
 console.log(bthAge);
+
+//Section Two
+
+let fullName = "Paulinus Offozor";
+let firstName = fullName.slice(0, 8);
+console.log(firstName);
+
+//Boolean Toggle
+let isActive = true;
+isActive = !isActive;
+isActive = !isActive;
+
+console.log(isActive);
+
+//Array Concatenation
+let oddNumbers = [1, 3, 5, 7, 9];
+let evenNumbers = [2, 4, 6, 8];
+
+let combinedNumbers = oddNumbers.concat(evenNumbers);
+console.log(combinedNumbers);
+
+//Strict Vs Loose Equality
+let huxNumber = "28";
+let rooms = 2;
+console.log(oddNumbers === evenNumbers);
+console.log(oddNumbers == evenNumbers);
+
+//String Replacement
+let myDog = "Is a bad dog";
+let dog = myDog.replace("bad", "good");
+console.log(dog);
+
+//Nullish Coalescing
+let dogsName;
+let result = dogsName ?? "unknown";
+console.log(result);
+
+//Array Includes
+let colors = ["red", "green", "blue"];
+let hasBlue = colors.includes("blue");
+console.log(hasBlue);
