@@ -82,14 +82,15 @@ let xGirlFriends = Number(girlFriends);
 console.log(xGirlFriends, typeof xGirlFriends);
 
 //Type Coercion
-let myAge = "20";
-let firendAge = 21;
+let myAge = "5";
+let firendAge = 10;
 
 let bthAge = myAge + firendAge;
 console.log(bthAge);
 
 //Section Two
 
+//String Slicing
 let fullName = "Paulinus Offozor";
 let firstName = fullName.slice(0, 8);
 console.log(firstName);
@@ -128,3 +129,49 @@ console.log(result);
 let colors = ["red", "green", "blue"];
 let hasBlue = colors.includes("blue");
 console.log(hasBlue);
+
+//String Length
+let colors2 = ["red", "green", "blue"];
+console.log(colors2.length);
+
+//Comparison Operators
+const age1 = 45;
+const age2 = 65;
+
+console.log(age1 > age2);
+console.log(age1 < age2);
+console.log(age1 >= age2);
+console.log(age1 <= age2);
+console.log(age1 === age2);
+console.log(age1 !== age2);
+
+//Array Creation
+const friends = ["Michael", "Steven", "Peter"];
+const firstName2 = "Paulinus";
+const Paulinus = [firstName2, "Schmedtmann", 2037 - 1991, "teacher", friends];
+console.log(Paulinus);
+console.log(Paulinus.length);
+
+//Ternary Operator
+const age22 = 25;
+const oldEnough = age22 >= 18 ? "Adult" : "Minor";
+console.log(`You are an ${oldEnough}`);
+
+//Null vs Undefined
+const chid = null;
+const wife = undefined;
+
+console.log(chid === wife);
+console.log(chid == wife);
+
+//Array inxdex Access
+const fruits = ["Apple", "Banana", "Cherry", "Mango", "Elderberry"];
+
+console.log(fruits[1]);
+console.log(fruits[friends.length - 1]);
+
+//Template Literals
+const products = "phones";
+const price = 200;
+
+console.log(`The ${products} costs ${price}`);
