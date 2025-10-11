@@ -45,6 +45,12 @@ console.log(year);
 let agePaul = 25;
 let ageJoy = 17;
 
+//String Length
+let quote = "Believe you can and you're halfway there.";
+let length = quote.length;
+
+console.log(quote.length);
+
 //Comparison Operators
 console.log(agePaul > ageJoy);
 console.log(ageJoy < agePaul);
@@ -72,6 +78,11 @@ let aboutMe = [2000, { name: "Paulinus", age: 20 }, true, null, "Hello"];
 console.log(aboutMe);
 console.log(typeof aboutMe);
 
+//Ternary Operator
+const age22 = 25;
+const oldEnough = age22 >= 18 ? "Adult" : "Minor";
+console.log(`You are an ${oldEnough}`);
+
 //String to Number
 let girlFriends = "2";
 
@@ -81,12 +92,41 @@ console.log(girls, typeof girls);
 let xGirlFriends = Number(girlFriends);
 console.log(xGirlFriends, typeof xGirlFriends);
 
+//Null vs Undefined
+const chid = null;
+const wife = undefined;
+
+console.log(chid === wife);
+console.log(chid == wife);
+
+//Array index Access
+const fruits = ["Apple", "Banana", "Cherry", "Mango", "Elderberry"];
+
+console.log(fruits[1]);
+console.log(fruits[fruits.length - 1]);
+
 //Type Coercion
 let myAge = "5";
 let firendAge = 10;
 
 let bthAge = myAge + firendAge;
 console.log(bthAge);
+
+//Array Push and Pop
+const numbers = [22, 34, 95];
+console.log(numbers);
+
+numbers.push(55);
+console.log(numbers);
+
+numbers.pop();
+console.log(numbers);
+
+//Template Literals
+const products = "phones";
+const price = 200;
+
+console.log(`The ${products} costs $${price}`);
 
 //Section Two
 
@@ -152,26 +192,6 @@ const Paulinus = [firstName2, "Schmedtmann", 2037 - 1991, "teacher", friends];
 console.log(Paulinus);
 console.log(Paulinus.length);
 
-//Ternary Operator
-const age22 = 25;
-const oldEnough = age22 >= 18 ? "Adult" : "Minor";
-console.log(`You are an ${oldEnough}`);
-
-//Null vs Undefined
-const chid = null;
-const wife = undefined;
-
-console.log(chid === wife);
-console.log(chid == wife);
-
-//Array inxdex Access
-const fruits = ["Apple", "Banana", "Cherry", "Mango", "Elderberry"];
-
-console.log(fruits[1]);
-console.log(fruits[friends.length - 1]);
-
-//Template Literals
-const products = "phones";
-const price = 200;
-
-console.log(`The ${products} costs ${price}`);
+//Type Conversion
+const number = 42;
+console.log(String(number));
